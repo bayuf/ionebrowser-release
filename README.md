@@ -5,12 +5,8 @@
 
 **Aplikasi browser ujian terkunci (Lockdown Exam Browser) yang simpel dan aman untuk ujian CBT di HP Android siswa.**
 
-[![Versi](https://img.shields.io/badge/Versi-1.0.0-2563EB?style=for-the-badge)](https://github.com/bayuf/ionebrowser-release/releases)
-[![Platform](https://img.shields.io/badge/Android-6.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#syarat-hp-cek-sebelum-ujian)
-[![Lisensi](https://img.shields.io/badge/Lisensi-MIT-10B981?style=for-the-badge)](#lisensi--kredit)
-
 <p>
-  <a href="https://github.com/bayuf/ionebrowser-release/releases"><b>⬇️ Unduh APK (v1.0.0)</b></a> •
+  <a href="https://github.com/bayuf/ionebrowser-release/releases"><b>⬇️ Unduh APK</b></a> •
   <a href="#-syarat-hp-cek-sebelum-ujian">Syarat HP</a> •
   <a href="#-cara-pasang-di-hp">Cara Pasang</a> •
   <a href="#-panduan-untuk-siswa">Panduan Siswa</a> •
@@ -55,7 +51,7 @@ Selama ujian berlangsung, IoneBrowser akan **mengunci tampilan layar** hanya pad
 
 Ikuti langkah mudah berikut untuk memasang IoneBrowser di HP Android kamu:
 
-1. **Unduh file APK resmi** versi terbaru (`v1.0.0`) dari halaman **[Releases GitHub](https://github.com/bayuf/ionebrowser-release/releases)**.
+1. **Unduh file APK resmi** versi terbaru dari halaman **[Releases GitHub](https://github.com/bayuf/ionebrowser-release/releases)**.
 2. **Buka file APK** yang sudah selesai diunduh.
 3. Jika muncul permintaan izin *"Pasang aplikasi tidak dikenal"* (*Install unknown apps*), pilih **Izinkan / Allow**.
 4. Tunggu proses pemasangan selesai, lalu buka aplikasi **IoneBrowser**.
