@@ -220,6 +220,11 @@ Bisa. Secara teknis, IoneBrowser akan membuka alamat server ujian apa pun yang d
 PIN Admin hanya tersimpan di HP Admin dan tidak punya fitur lupa PIN / pemulihan. Jika lupa, Admin harus melakukan penyiapan ulang dari awal.
 </details>
 
+<details>
+<summary><b>13. Bagaimana jika muncul peringatan "Aplikasi tidak diketahui telah diblokir"?</b></summary>
+<br>
+Peringatan ini muncul karena fitur <b>Pemblokir Otomatis</b> (Auto Blocker) pada perangkat aktif. Untuk mengatasinya, buka <b>Pengaturan > Keamanan dan privasi > Pemblokir Otomatis</b>, nonaktifkan sementara fitur tersebut, lalu ulangi proses instalasi aplikasi. Setelah aplikasi terpasang, fitur ini dapat diaktifkan kembali.
+</details>
 ---
 
 ## ⚠️ Batasan Aplikasi yang Perlu Diketahui
