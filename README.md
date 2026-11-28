@@ -243,7 +243,7 @@ Agar penggunaan berjalan realistis dan transparan, berikut beberapa batasan tekn
 | :--- | :--- |
 | **Nama Aplikasi** | IoneBrowser *(dibaca: "IwanBrowser")* |
 | **Package Name** | `com.byou.IoneBrowser` |
-| **Versi Saat Ini** | ![GitHub tag](https://img.shields.io/github/v/tag/bayuf/ionebrowser-release?label=&style=flat-square) |
+| **Versi Saat Ini** | [![GitHub release](https://img.shields.io/github/v/release/bayuf/ionebrowser-release?label=&style=flat-square)](https://github.com/bayuf/ionebrowser-release/releases)|
 | **Platform** | Android (Minimal Android 6.0 / API 23) |
 | **Repositori Resmi** | [github.com/bayuf/ionebrowser-release](https://github.com/bayuf/ionebrowser-release) |
 | **Pengembang** | **Bayu Firmansyah** |
